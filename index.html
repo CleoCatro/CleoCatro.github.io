@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreativeGifts - Креативные Подарки</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#hero" class="logo">Creative<span>Gifts</span></a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#hero">Главная</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#features">Преимущества</a></li>
+                    <li><a href="#products">Подарки</a></li>
+                    <li><a href="#testimonials">Отзывы</a></li>
+                    <li><a href="#review-form">Оставить отзыв</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Креативные Подарки, которые Запомнятся Навсегда</h1>
+                <p>Создаем уникальные подарки, наполненные эмоциями и воспоминаниями. Каждый подарок — это история, которую мы расскажем за вас.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn">Посмотреть подарки</a>
+                    <a href="#contact" class="btn btn-secondary">Заказать подарок</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div>Креативная студия</div>
+                </div>
+                <div class="about-text">
+                    <h2>О нашей студии</h2>
+                    <p>Мы команда энтузиастов, которые верят, что подарки должны быть не просто вещами, а настоящими эмоциями. Наша миссия — превращать обычные моменты в незабываемые воспоминания.</p>
+                    <p>С 2020 года мы создали более 5000 уникальных подарков для наших клиентов по всему миру. Каждый проект — это индивидуальный подход и внимание к деталям.</p>
+                    <p>Мы работаем с лучшими материалами и используем современные технологии для создания подарков, которые действительно удивляют.</p>
+                    <a href="#contact" class="btn">Связаться с нами</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features">
+        <div class="container">
+            <h2>Наши преимущества</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-gift"></i></div>
+                    <h3>Уникальность</h3>
+                    <p>Каждый подарок создается индивидуально под вашего получателя. Никаких шаблонов!</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Быстрое исполнение</h3>
+                    <p>Готовы выполнить заказ в течение 24-48 часов. Срочные заказы — наша специализация!</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Гарантия качества</h3>
+                    <p>Используем только проверенные материалы и технологии. Гарантируем качество каждого подарка.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <div class="container">
+            <h2>Популярные подарки</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">Подарочная коробка</div>
+                    <div class="product-info">
+                        <h3>Коробка сюрпризов</h3>
+                        <p>Соберем уникальную коробку с 5-10 сюрпризами, которые точно понравятся получателю.</p>
+                        <div class="product-price">от 1500 ₽</div>
+                        <button class="btn" onclick="showOrderForm('Коробка сюрпризов')">Заказать</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">Фотоальбом</div>
+                    <div class="product-info">
+                        <h3>Индивидуальный фотоальбом</h3>
+                        <p>Создадим красивый фотоальбом с вашими воспоминаниями и персонализированными надписями.</p>
+                        <div class="product-price">от 2500 ₽</div>
+                        <button class="btn" onclick="showOrderForm('Индивидуальный фотоальбом')">Заказать</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">3D-модель</div>
+                    <div class="product-info">
+                        <h3>3D-модель по фото</h3>
+                        <p>Создадим точную 3D-модель любого предмета или человека по вашему фото.</p>
+                        <div class="product-price">от 3500 ₽</div>
+                        <button class="btn" onclick="showOrderForm('3D-модель по фото')">Заказать</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <h2>Отзывы наших клиентов</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>Заказала подарок для мужа на годовщину свадьбы. Получилось невероятно красиво и трогательно! Он был в полном восторге и до сих пор показывает всем друзьям.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">А</div>
+                            <div class="author-info">
+                                <h4>Анна Петрова</h4>
+                                <p>Заказала 15.10.2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>Сделали подарок для корпоратива — индивидуальные брелки для всех сотрудников. Очень качественно и быстро! Все остались довольны, будем обращаться еще.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">М</div>
+                            <div class="author-info">
+                                <h4>Михаил Сидоров</h4>
+                                <p>Заказал 22.11.2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>Подарок для мамы на день рождения — фотоальбом с нашими детскими фотографиями. Она плакала от счастья! Спасибо за такую красоту и внимание к деталям.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">Е</div>
+                            <div class="author-info">
+                                <h4>Елена Козлова</h4>
+                                <p>Заказала 05.12.2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Review Form Section -->
+    <section id="review-form">
+        <div class="container">
+            <h2>Оставить свой отзыв</h2>
+            <div class="review-container">
+                <div class="review-info">
+                    <h3>Почему стоит оставить отзыв?</h3>
+                    <div class="review-detail">
+                        <div class="review-icon"><i class="fas fa-star"></i></div>
+                        <div><h4>Помогите другим</h4><p>Ваши отзывы помогают другим клиентам принимать решение о выборе наших подарков.</p></div>
+                    </div>
+                    <div class="review-detail">
+                        <div class="review-icon"><i class="fas fa-heart"></i></div>
+                        <div><h4>Поддержите нас</h4><p>Мы ценим каждое мнение и используем его для улучшения наших услуг.</p></div>
+                    </div>
+                    <div class="review-detail">
+                        <div class="review-icon"><i class="fas fa-lightbulb"></i></div>
+                        <div><h4>Предложите идеи</h4><p>Расскажите нам о новых идеях для подарков или улучшениях в работе.</p></div>
+                    </div>
+                </div>
+                <div class="review-form">
+                    <form id="reviewForm">
+                        <div class="form-group">
+                            <input type="text" id="reviewName" name="reviewName" placeholder="Ваше имя *" required>
+                            <div class="error-message" id="reviewNameError">Пожалуйста, введите ваше имя</div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="reviewEmail" name="reviewEmail" placeholder="Ваш email *" required>
+                            <div class="error-message" id="reviewEmailError">Пожалуйста, введите корректный email</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="reviewRating" style="display: block; margin-bottom: 8px; font-weight: bold; color: var(--dark);">Ваша оценка:</label>
+                            <div class="rating-input">
+                                <input type="radio" id="star5" name="rating" value="5" required>
+                                <label for="star5"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star4" name="rating" value="4">
+                                <label for="star4"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star3" name="rating" value="3">
+                                <label for="star3"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star2" name="rating" value="2">
+                                <label for="star2"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star1" name="rating" value="1">
+                                <label for="star1"><i class="fas fa-star"></i></label>
+                            </div>
+                            <div class="error-message" id="reviewRatingError">Пожалуйста, поставьте оценку</div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="reviewText" name="reviewText" placeholder="Ваш отзыв *" required></textarea>
+                            <div class="error-message" id="reviewTextError">Пожалуйста, напишите ваш отзыв (минимум 20 символов)</div>
+                        </div>
+                        <button type="submit" class="btn">Оставить отзыв</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Свяжитесь с нами</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Контактная информация</h3>
+                    <div class="contact-detail">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div><h4>Адрес</h4><p>г. Екатеринбург</p></div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div><h4>Телефон</h4><p>+7 (123) 456-78-90</p></div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div><h4>Email</h4><p>info@creativegifts.ru</p></div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div><h4>Режим работы</h4><p>Пн-Пт: 10:00 - 20:00<br>Сб-Вс: 11:00 - 18:00</p></div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Ваше имя *" required>
+                            <div class="error-message" id="nameError">Пожалуйста, введите ваше имя</div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Ваш email *" required>
+                            <div class="error-message" id="emailError">Пожалуйста, введите корректный email</div>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Ваш телефон *" required>
+                            <div class="error-message" id="phoneError">Пожалуйста, введите корректный номер телефона</div>
+                        </div>
+                        <div class="form-group">
+                            <select id="giftType" name="giftType" required>
+                                <option value="">Выберите тип подарка</option>
+                                <option value="box">Коробка сюрпризов</option>
+                                <option value="album">Индивидуальный фотоальбом</option>
+                                <option value="3d">3D-модель по фото</option>
+                                <option value="other">Другой подарок</option>
+                            </select>
+                            <div class="error-message" id="giftTypeError">Пожалуйста, выберите тип подарка</div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Ваше сообщение или пожелания *" required></textarea>
+                            <div class="error-message" id="messageError">Пожалуйста, введите ваше сообщение</div>
+                        </div>
+                        <button type="submit" class="btn">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>CreativeGifts</h3>
+                    <p>Создаем креативные подарки, которые запомнятся навсегда. Каждый подарок — это история, которую мы расскажем за вас.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Навигация</h3>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Главная</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#features">Преимущества</a></li>
+                        <li><a href="#products">Подарки</a></li>
+                        <li><a href="#testimonials">Отзывы</a></li>
+                        <li><a href="#review-form">Оставить отзыв</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> г. Екатеринбург</li>
+                        <li><i class="fas fa-phone"></i> +7 (123) 456-78-90</li>
+                        <li><i class="fas fa-envelope"></i> info@creativegifts.ru</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
